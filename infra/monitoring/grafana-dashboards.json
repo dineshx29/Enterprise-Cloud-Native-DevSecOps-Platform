@@ -1,0 +1,8 @@
+{
+  "title": "Enterprise Platform Overview",
+  "panels": [
+    { "title": "Requests", "type": "timeseries" },
+    { "title": "Errors", "type": "timeseries" },
+    { "title": "Latency", "type": "timeseries" }
+  ]
+}

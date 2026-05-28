@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: analytics-service
+  namespace: enterprise-platform
+spec:
+  selector:
+    app: analytics-service
+  ports:
+    - port: 8004
+      targetPort: 8004
